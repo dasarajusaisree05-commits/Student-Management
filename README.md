@@ -1,33 +1,38 @@
 # Student Management System
 
-## Introduction
+## Project Description.
 Student Management System is a software
 application used to manage student records.
 
 ## Features
--Add student details
--View student records
--Update student information
--Delete student records
+-Student Registration
+-Student Login
+-Update Student Details
+-Search Student Records
+-Generate Reports
 
-##Requirements
+##Technologies Used
+-Python
+-MySQL
 -Git
--A web browser
--A Github account
+-GitHub
 
 ##Installation
-git clone
-https://github.com/dasarajusaisree05-commits/
-Student-Management.git
+1.Install Python.
+2. Clone the repository.
+3.Install the required dependencies.
+4.Configure the database.
 
-##Usage
-Open the project folder to view and manage the student files.
+##How to Run
+```bash
+python main.py
+```
 
-##Contributing
-Fork the repository, make changes and submit a pull request.
+##Contributors
+Student Project Team
 
 ##License
-This project is for educational purposes.
+MIT License
 
-##Contact
-Github: dasarajusaisree05-commits
+
+
